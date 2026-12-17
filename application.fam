@@ -1,0 +1,17 @@
+App(
+    appid="print_prank",
+    name="Printer Prank",
+    apptype=FlipperAppType.MENUEXTERNAL,
+    targets=["all"],
+    entry_point="print_prank_app",
+    requires=[
+        "gui",
+    ],
+    stack_size=8 * 1024,
+    fap_category="Tools",
+    fap_description="Nutzt die bestehende WLAN-Verbindung der Firmware, findet Drucker per mDNS und druckt 'YOU GOT PRANKED' - 1x oder 100x. Nur im eigenen/autorisierten Netz.",
+    fap_version="1.0",
+    fap_author="valerio",
+    icon="A_Sub1ghz_14",
+    order=69,
+)
